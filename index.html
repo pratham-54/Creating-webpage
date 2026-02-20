@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goods and Services Tax</title>
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+}
+.top-header{
+    background:#0d2c5b;
+    color:#fff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.top-header h1{
+    margin:0;
+    font-size:26px;
+}
+.top-header small{
+    font-size:14px;
+    display:block;
+}
+.auth-buttons button{
+    background:#fff;
+    color:#0d2c5b;
+    border:none;
+    padding:8px 18px;
+    margin-left:10px;
+    border-radius:4px;
+    cursor:pointer;
+    font-weight:bold;
+}
+.navbar{
+    background:#1d4f91;
+    display:flex;
+    padding:0 40px;
+}
+.navbar a{
+    color:#fff;
+    padding:15px 20px;
+    text-decoration:none;
+    display:block;
+    font-size:15px;
+}
+.navbar a:hover{
+    background:#163d70;
+}
+.hero{
+
+    background-image:image gst.png  ;
+    background:linear-gradient(to right,#2b63a6,#6fa6d9);
+    height:250px;
+}
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+}
+.flex{
+    display:flex;
+    gap:20px;
+}
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:6px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.news{
+    flex:2;
+}
+.help{
+    flex:1;
+}
+.news h3,.help h3{
+    margin-top:0;
+}
+.news-item{
+    padding:12px 0;
+    border-bottom:1px solid #ddd;
+}
+.news-item:last-child{
+    border:none;
+}
+.help ul{
+    list-style:none;
+    padding:0;
+}
+.help li{
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+}
+.help li:last-child{
+    border:none;
+}
+.upcoming{
+    margin-top:30px;
+}
+.tabs{
+    display:flex;
+    border-bottom:2px solid #ccc;
+}
+.tabs div{
+    padding:12px 25px;
+    cursor:pointer;
+    background:#e9eef6;
+    border-right:1px solid #ccc;
+}
+.tabs div.active{
+    background:#fff;
+    font-weight:bold;
+}
+.table-container{
+    overflow-x:auto;
+    background:#fff;
+    padding:20px;
+    border-radius:6px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    text-align:left;
+}
+th,td{
+    border:1px solid #ccc;
+    padding:12px;
+}
+th{
+    background:#e9eef6;
+}
+.footer{
+    background:#0d2c5b;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-header">
+    <img src="ashoka stambh.png">
+    <div>
+        <h1>Goods and Services Tax</h1>
+        <small>Government of India, States and Union Territories</small>
+    </div>
+    <div class="auth-buttons">
+        <button>REGISTER</button>
+        <button>LOGIN</button>
+    </div>
+</div>
+
+<div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">GST Law</a>
+    <a href="#">Downloads</a>
+    <a href="#">Search Taxpayer</a>
+    <a href="#">Help and Taxpayer Facilities</a>
+    <a href="#">e-Invoice</a>
+    <a href="#">News and Updates</a>
+    
+</div>
+<div class="hero">
+    <img src="image gst.png" style="width:200%; height:200px; object-fit:cover;">
+</div>
+
+
+<div class="container">
+    <div class="flex">
+        <div class="card news">
+            <h3>News and Updates</h3>
+            <div class="news-item">
+                <strong>Attention : Update on Advisory on Interest Collection and Related Enhancements in GSTR-3B</strong><br>
+                <small>Feb 19th, 2026</small>
+            </div>
+            <div class="news-item">
+                <strong>Gross and Net GST revenue collections for the month of Jan, 2026</strong><br>
+                <small>Feb 1st, 2026</small>
+            </div>
+            <div class="news-item">
+                <strong>Advisory on Interest Collection and Related Enhancements in GSTR-3B</strong><br>
+                <small>Jan 30th, 2026</small>
+            </div>
+        </div>
+
+        <div class="card help">
+            <h3>Popular Help Topics</h3>
+            <ul>
+                <li>How do I register with GST?</li>
+                <li>How do I apply for refund?</li>
+                <li>How do I file returns?</li>
+                <li>How can I use Returns Offline Tool?</li>
+                <li>How do I file an appeal?</li>
+                <li>How do I file intimation about voluntary payment?</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="upcoming">
+        <h3>Upcoming Due Dates</h3>
+        <div class="tabs">
+            <div class="active">Monthly</div>
+            <div>Quarterly</div>
+            <div>Other Due Dates</div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>Return</th>
+                    <th>Period</th>
+                    <th>Due Date</th>
+                </tr>
+                <tr>
+                    <td>GSTR-3B</td>
+                    <td>Jan, 2026</td>
+                    <td>Feb 20th, 2026</td>
+                </tr>
+                <tr>
+                    <td>GSTR-1</td>
+                    <td>Jan, 2026</td>
+                    <td>Feb 11th, 2026</td>
+                </tr>
+                <tr>
+                    <td>IFF (Optional)</td>
+                    <td>Jan, 2026</td>
+                    <td>Feb 13th, 2026</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Goods and Services Tax Network
+</div>
+
+</body>
+</html>
